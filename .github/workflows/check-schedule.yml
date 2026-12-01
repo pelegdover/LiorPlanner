@@ -1,0 +1,14 @@
+name: Check Schedule JSON
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  validate-json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate sample_schedule.json
+        run: python3 -m json.tool sample_schedule.json > /dev/null && echo "sample_schedule.json is valid!"
