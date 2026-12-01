@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Morning Meeting",
+    "time": "09:30",
+    "location": "Rosh HaAyin",
+    "fixed_time": true
+  },
+  {
+    "title": "Client Site Visit",
+    "time": "flexible",
+    "location": "Tel Aviv",
+    "fixed_time": false
+  },
+  {
+    "title": "Quick Errand",
+    "time": "flexible",
+    "location": "Petah Tikva",
+    "fixed_time": false
+  }
+]
